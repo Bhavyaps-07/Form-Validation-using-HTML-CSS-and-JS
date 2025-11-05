@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.formdiv{
+    display: none;
+    margin-left: 77vh;
+    /* margin-top: 20px; */
+    width:69vh !important;
+    height: 96vh !important;
+    background-color: white;
+    padding-left: 30px;
+    padding-top: 20px;
+    border-radius: 8px;
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   
+   
+}
+.subbtn{
+    background-color: rgb(23, 105, 108);
+    width: 150px;
+    height: 40px;
+    color: white;
+    border: none;
+    margin-left: 155px;
+    border-radius: 4px;
+}
+.subbtn:hover{
+   border: 2px solid black;
+}
+.error {
+      color: red;
+      font-size: 13px;
+      margin-top: 3px;
+      display: block;
+}
+.formhead{
+   
+   padding-left: 105px;
+}
+.inputbox{
+   width: 440px !important;
+   height: 40px;
+   border: 2px solid black !important; 
+}
+.bgsent{
+   padding-top: 50px;
+   margin-left:40px ;
+   font-size: 40px;
+}
+.showbtn{
+   width: 150px;
+   height: 40px;
+   background-color: black;
+   color: white;
+   border: 2px solid white;
+   border-radius: 4px;
+}
+.sentdiv{
+   width: 70vh;
+   height: 20vh;
+}
+ .namefield{
+   display: inline-block;   
+  vertical-align: top;     
+  margin-right: 20px; 
+}
+.nameinput{
+   width: 185px;
+   height: 30px;
+   border: 2px solid black !important;
+}
+/* .namefield,
+.field {
+  display: block;           
+  margin-bottom: 18px;      
+} */
+label {
+  display: block;          
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+@media(max-width:992px){
+   .formdiv{
+      width:min(300px,95%)
+   }
+}
+/* @media (max-width: 575.98px) {
+  .formdiv {
+    width: 95%;
+    padding: 10px;
+  }
+  .formhead {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  .showbtn {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+} */
+
+/* 
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .formdiv {
+    width: 80%;
+  }
+  .formhead {
+    font-size: 1.3rem;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .formdiv {
+    width: 70%;
+  }
+}
+
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .formdiv {
+    width: 60%;
+  }
+}
+
+
+@media (min-width: 1200px) {
+  .formdiv {
+    width: 50%;
+  }
+}  */
